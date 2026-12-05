@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animesh Kumar — Stilta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<script data-goatcounter="https://animesh452.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <p class="letterhead mono">Prepared for Stilta — AI Engineer</p>
+    <h1 class="name">Animesh Kumar</h1>
+    <p class="positioning">AI/ML engineer who ships agentic systems end to end, from retrieval evaluation to production deployment.</p>
+  </header>
+
+  <section class="block" id="why">
+    <h2 class="block-title"><span class="idx">1</span> Why Stilta</h2>
+    <div class="prose">
+<p>Stilta is building for users who can't act on an unsupported claim, and that constraint shaped most of my work at Trinity Tree, a clinical psychology practice. I co-built an LLM pipeline there that publishes nothing until a second model has checked it against source content and a clinician has approved it. The review gate I owned had to survive container restarts and count only the first click.</p><p>Patent invalidity and freedom-to-operate work raise the cost of a wrong citation far above a social post's, and I want to build where that cost is the point. My production work is in Python; I haven't shipped TypeScript yet, and it's the first thing I'd ramp up on.</p>    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block-title"><span class="idx">2</span> Relevant work</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
+        <p class="work-why">An agentic LLM system live with real reviewers since mid-September, where grounding, model choice and production debugging were the work.</p>
+        <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Cloud Run</li><li class="mono">Cloud Scheduler</li><li class="mono">Firestore</li><li class="mono">LangSmith</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>MatchDay</h3>
+        <p class="work-why">A custom 21-tool agent loop with retries and failed-turn rollback, no framework, live with a public repo.</p>
+        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG.</p>
+        <p class="work-links mono">
+<a href="https://matchday-901040990547.us-central1.run.app/">Live demo</a><a href="https://github.com/Animesh452/wc2026-agent">Repo</a>        </p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">FastAPI</li><li class="mono">Gemini via Vertex AI (google-genai)</li><li class="mono">Cloud Run</li><li class="mono">MongoDB Atlas + MongoDB MCP</li><li class="mono">Google Cloud Discovery Engine</li><li class="mono">ESPN public API</li><li class="mono">pytest</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>SkillBridge</h3>
+        <p class="work-why">Framework-based multi-agent orchestration, the closest match to the multi-agent architecture this role owns.</p>
+        <p class="work-desc">JD + resume → skill-gap analysis → one course per gap; a 4-agent, two-crew CrewAI Flows pipeline with Pydantic-validated outputs and Python-enforced guarantees.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">CrewAI Flows</li><li class="mono">Pydantic</li><li class="mono">Groq (Llama 3.3 70B + Llama 3.1 8B)</li><li class="mono">Serper</li><li class="mono">Gradio</li><li class="mono">Hugging Face Spaces</li>        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="fit">
+    <h2 class="block-title"><span class="idx">3</span> Direct fit</h2>
+    <div class="fit-ledger">
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Shipped agentic systems to production; made LLMs reliable through context engineering, retrieval and evals</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: a Gemini 3.5 Flash critic checks every claim in the GPT-5.5 writer's draft against the practice's website content. In the model comparison we co-ran, one candidate was dropped for fabricating credentials.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Take an AI capability from sketch to production single-handedly: design the evals, wire the pipeline, deploy it</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay, done alone from first idea to a public Cloud Run service: I wrote the tool-calling loop, built a 28-query hand-labeled retrieval eval whose fix raised hit@2 on the 24 answerable queries from 0.583 to 0.917, and handled deployment.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Own the full lifecycle, from customer needs to watching it in production</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: weekly sprints with the clinical lead. After launch, I traced a clinician's failed approve click to Cloud Run cold starts, which ruled out my own memory-leak hypothesis.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Multi-agent architecture</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>SkillBridge: two CrewAI crews share typed state, and a Python validator guarantees exactly one course per skill gap, re-invoking the crew for any gap the curator missed.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logistics">
+    <h2 class="block-title"><span class="idx">4</span> Logistics</h2>
+    <div class="prose small">
+<p>Open to relocating for the role. Start date would depend on work authorization and relocation, which I'm happy to discuss.</p>    </div>
+  </section>
+
+  <footer class="block contact" id="contact">
+    <h2 class="block-title"><span class="idx">5</span> Contact</h2>
+    <ul class="contact-list">
+<li><a href="https://animesh452.github.io/for/resume/a/Animesh_Kumar_Resume.pdf">Resume</a></li><li><a href="https://linkedin.com/in/animeshk452">LinkedIn</a></li><li><a href="https://github.com/Animesh452">GitHub</a></li><li><a href="https://animesh452.github.io">Portfolio</a></li>    </ul>
+  </footer>
+
+</main>
+</body>
+</html>
