@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animesh Kumar — GetCrux</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<script data-goatcounter="https://animesh452.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <p class="letterhead mono">Prepared for GetCrux</p>
+    <h1 class="name">Animesh Kumar</h1>
+    <p class="positioning">AI/ML engineer who ships agentic systems end to end, from retrieval evaluation to production deployment.</p>
+  </header>
+
+  <section class="block" id="why">
+    <h2 class="block-title"><span class="idx">1</span> Why GetCrux</h2>
+    <div class="prose">
+<p>GetCrux is built to explain why one ad works and another doesn't, then recommend exactly what to launch next and produce it on-brand. I'd want to work on that middle step: building and evaluating the systems that turn creative attributes into recommendations, and checking that what your agents generate stays true to the brand.</p><p>The closest work I've done is a social media pipeline at Trinity Tree, a clinical psychology practice, that my teammate and I built to draft captions and images for three platforms from the practice's own content. Ad-platform data is new to me. What I'd bring is the habit of testing a system before trusting it.</p>    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block-title"><span class="idx">2</span> Relevant work</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
+        <p class="work-why">Generates marketing content daily. In the local n8n prototype I built first, I compared three caption models and wrote a rotating image prompt to break up look-alike images.</p>
+        <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">gpt-image-2</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Cloud Run</li><li class="mono">Firestore</li><li class="mono">LangSmith</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>E-commerce recommender</h3>
+        <p class="work-why">System design for recommending what to show next and testing whether it worked, built in about five days on synthetic retail data.</p>
+        <p class="work-desc">Hybrid collaborative + content-based recommender served via FastAPI, with an A/B testing framework and MLOps monitoring, deployed to AWS ECS Fargate.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">scikit-learn (Truncated SVD, TF-IDF)</li><li class="mono">pandas</li><li class="mono">SciPy</li><li class="mono">FastAPI</li><li class="mono">Docker</li><li class="mono">ECS Fargate</li><li class="mono">CloudWatch</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>MatchDay</h3>
+        <p class="work-why">A personal project, built solo: an eval that found why a live agent's retrieval was failing, and the fix that followed.</p>
+        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG.</p>
+        <p class="work-links mono">
+<a href="https://matchday-901040990547.us-central1.run.app/">Live demo</a><a href="https://github.com/Animesh452/wc2026-agent">Repo</a>        </p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">FastAPI</li><li class="mono">Gemini via Vertex AI (google-genai)</li><li class="mono">Cloud Run</li><li class="mono">MongoDB Atlas + MongoDB MCP</li><li class="mono">Google Cloud Discovery Engine</li><li class="mono">ESPN public API</li><li class="mono">pytest</li>        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="fit">
+    <h2 class="block-title"><span class="idx">3</span> Direct fit</h2>
+    <div class="fit-ledger">
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">What you're building</span>Recommend exactly what to launch next</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>E-commerce recommender, on synthetic data: a hybrid that shifts collaborative and content-based weights by user history, plus an A/B framework with a minimum-sample gate, so it won't declare a winner before the data supports one.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">What you're building</span>Know exactly what's working and why</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: I measured why retrieval failed instead of guessing. A 28-query hand-labeled eval traced 9 of 10 answerable misses to a relevance threshold discarding correct results, not bad ranking; fixing it raised hit@2 from 0.583 to 0.917.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">What you're building</span>Go from ideas to on-brand creatives, with the brand kit as context for all generation</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: in a local n8n prototype, I replaced website scraping with a hand-curated content brief so captions drew only on controlled, brand-safe content, with per-platform rules for length, hashtags and calls to action.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logistics">
+    <h2 class="block-title"><span class="idx">4</span> Logistics</h2>
+    <div class="prose small">
+<p>Based in San Francisco, so no relocation is needed. Currently authorized to work in the US on F-1 OPT and eligible for the 24-month STEM OPT extension with an E-Verify employer, which would cover me through May 2029; H-1B sponsorship would be needed after that. Available to start within two weeks of an offer.</p>    </div>
+  </section>
+
+  <footer class="block contact" id="contact">
+    <h2 class="block-title"><span class="idx">5</span> Contact</h2>
+    <ul class="contact-list">
+<li><a href="https://animesh452.github.io/for/resume/b/Animesh_Kumar_Resume.pdf">Resume</a></li><li><a href="https://linkedin.com/in/animeshk452">LinkedIn</a></li><li><a href="https://github.com/Animesh452">GitHub</a></li><li><a href="https://animesh452.github.io">Portfolio</a></li>    </ul>
+  </footer>
+
+</main>
+</body>
+</html>
