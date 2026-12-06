@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animesh Kumar — Autostep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<script data-goatcounter="https://animesh452.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <p class="letterhead mono">Prepared for Autostep — SWE/AI Engineer/FDE Contractor</p>
+    <h1 class="name">Animesh Kumar</h1>
+    <p class="positioning">AI engineer who turns manual processes into AI-powered workflows, from first prototype to production.</p>
+  </header>
+
+  <section class="block" id="why">
+    <h2 class="block-title"><span class="idx">1</span> Why Autostep</h2>
+    <div class="prose">
+<p>Autostep finds what a company should automate and checks whether the fix paid off. This contract is the building side of that: taking a request, building the automation or MCP integration in Python, and debugging it with the people who use it.</p><p>That's the part of the work I know best. At Trinity Tree, a clinical psychology practice, most of my work on our social media pipeline came after launch, fixing what the clinicians reviewing posts actually ran into. I'd rather stay with a fix until it holds up in use than hand it off once it runs.</p>    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block-title"><span class="idx">2</span> Relevant work</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>MatchDay</h3>
+        <p class="work-why">Built solo, live on Cloud Run with a public repo. A 28-query hand-labeled eval (24 answerable) found a relevance threshold discarding correct results; the fix raised hit@2 from 0.583 to 0.917.</p>
+        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG.</p>
+        <p class="work-links mono">
+<a href="https://matchday-901040990547.us-central1.run.app/">Live demo</a><a href="https://github.com/Animesh452/wc2026-agent">Repo</a>        </p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">FastAPI</li><li class="mono">Gemini via Vertex AI (google-genai)</li><li class="mono">Cloud Run</li><li class="mono">MongoDB Atlas + MongoDB MCP</li><li class="mono">Google Cloud Discovery Engine</li><li class="mono">ESPN public API</li><li class="mono">pytest</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
+        <p class="work-why">A live system with real clinical reviewers, publishing through the LinkedIn and Meta APIs, where much of the work was debugging in production.</p>
+        <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Cloud Run</li><li class="mono">Firestore</li><li class="mono">LinkedIn API</li><li class="mono">Meta Graph API</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Case tracking system</h3>
+        <p class="work-why">Automation built for non-technical colleagues: staff free-text notes turned into validated sheet updates, backed by more than 1,700 pytest tests.</p>
+        <p class="work-desc">Extended a Python document-automation pipeline to track every case in a Google Sheet, owning the slice that turns staff free-text notes into validated sheet updates and the email reminders that prompt providers to submit their reports.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">pytest</li><li class="mono">Google Sheets API (gspread + raw API)</li><li class="mono">Microsoft 365 email</li><li class="mono">regex</li><li class="mono">difflib</li><li class="mono">GitHub rulesets / PR review</li><li class="mono">Windows Task Scheduler</li>        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="fit">
+    <h2 class="block-title"><span class="idx">3</span> Direct fit</h2>
+    <div class="fit-ledger">
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Familiar with how LLM agents call tools and use the results</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: my own tool-calling loop, no framework. Model calls retry 429, 500 and 503 errors with backoff, and a failed turn is rolled back so a half-finished function call can't break later messages.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Build and maintain MCP integrations</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: the MongoDB MCP server runs as a subprocess started in the FastAPI lifespan, and every user-state read and write goes through it. Each result is checked, so "nothing found" can't be mistaken for a failed call.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Take a customer request, build the fix in Python, and debug it with the people using it</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Case tracking system, in development: I rebuilt the email reminders from the supervising psychologist's rules. A real-mailbox walkthrough caught an email copied to its own recipient; I fixed it. The live check then passed 31 of 31 on a sandbox sheet.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Experience shipping integrations with APIs</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: I co-built the publishers for three platforms. When LinkedIn went two weeks without posting, logs showed the token refresh never ran; I granted the narrowest role that fixed it and confirmed with a real post.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logistics">
+    <h2 class="block-title"><span class="idx">4</span> Logistics</h2>
+    <div class="prose small">
+<p>Based in San Francisco (Pacific time). Currently authorized to work in the US on F-1 OPT and eligible for the 24-month STEM OPT extension with an E-Verify employer, which would cover me through May 2029; H-1B sponsorship would be needed after that. Available to start within two weeks of an offer.</p>    </div>
+  </section>
+
+  <footer class="block contact" id="contact">
+    <h2 class="block-title"><span class="idx">5</span> Contact</h2>
+    <ul class="contact-list">
+<li><a href="https://animesh452.github.io/for/resume/a/Animesh_Kumar_Resume.pdf">Resume</a></li><li><a href="https://linkedin.com/in/animeshk452">LinkedIn</a></li><li><a href="https://github.com/Animesh452">GitHub</a></li><li><a href="https://animesh452.github.io">Portfolio</a></li>    </ul>
+  </footer>
+
+</main>
+</body>
+</html>
