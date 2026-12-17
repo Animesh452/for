@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animesh Kumar — Netic</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<script data-goatcounter="https://animesh452.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <p class="letterhead mono">Prepared for Netic — Forward Deployed Engineer (New Grad)</p>
+    <h1 class="name">Animesh Kumar</h1>
+    <p class="positioning">AI/ML engineer who ships agentic systems end to end, from retrieval evaluation to production deployment.</p>
+  </header>
+
+  <section class="block" id="why">
+    <h2 class="block-title"><span class="idx">1</span> Why Netic</h2>
+    <div class="prose">
+<p>Netic's FDE role describes the part of my work at Trinity Tree, a clinical psychology practice, that taught me the most. My teammate and I co-built an LLM pipeline that has been live with clinical reviewers since mid-September, and much of the real work came after launch, in weekly sprints with the clinical lead.</p><p>Voice agents and TypeScript are new to me. The work around them is familiar: shipping into someone's real workflow, then owning it once people depend on it. I want to do that where the result shows up as booked jobs for the essential service businesses the rest of the economy runs on.</p>    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block-title"><span class="idx">2</span> Relevant work</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
+        <p class="work-why">A live LLM system with real reviewers, where rollout, monitoring and post-launch debugging were the day-to-day work.</p>
+        <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Cloud Run</li><li class="mono">Cloud Scheduler</li><li class="mono">Firestore</li><li class="mono">LangSmith</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>MatchDay</h3>
+        <p class="work-why">Built solo and live: a public demo and repo you can try right now.</p>
+        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG.</p>
+        <p class="work-links mono">
+<a href="https://matchday-901040990547.us-central1.run.app/">Live demo</a><a href="https://github.com/Animesh452/wc2026-agent">Repo</a>        </p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">FastAPI</li><li class="mono">Gemini via Vertex AI (google-genai)</li><li class="mono">Cloud Run</li><li class="mono">MongoDB Atlas + MongoDB MCP</li><li class="mono">Google Cloud Discovery Engine</li><li class="mono">ESPN public API</li><li class="mono">pytest</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>Support Ticket Router</h3>
+        <p class="work-why">Automated routing with a person approving every drafted reply, the pattern an FDE ships into real workflows.</p>
+        <p class="work-desc">Fine-tuned support-ticket system: DistilBERT category and priority classifiers chained with a QLoRA-tuned Llama 3.2 3B that drafts a reply for human review.</p>
+        <p class="work-links mono">
+<a href="https://huggingface.co/spaces/AnimeshK509/ticket-router">Live demo</a>        </p>
+        <ul class="tags">
+<li class="mono">Llama 3.2 3B</li><li class="mono">QLoRA</li><li class="mono">PEFT</li><li class="mono">TRL</li><li class="mono">bitsandbytes</li><li class="mono">DistilBERT</li><li class="mono">Hugging Face Hub</li><li class="mono">W&B</li>        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="fit">
+    <h2 class="block-title"><span class="idx">3</span> Direct fit</h2>
+    <div class="fit-ledger">
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Own the end-to-end lifecycle, from design to rollout, and troubleshoot directly with stakeholders</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: I owned the human review gate. When a clinician's approve click failed after idle periods, Cloud Run metrics showed cold starts and ruled out my own memory-leak hypothesis.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Production monitoring and debugging across cloud infrastructure</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: LinkedIn went two weeks without posting. Logs showed the token refresh never ran and the service account couldn't write the secret. I granted the narrowest role that fixed it and confirmed with a real post.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Building and maintaining production systems in Python and FastAPI</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: a FastAPI service on Cloud Run, built solo. Model calls retry 429/500/503 errors with backoff and jitter, and a failed turn is rolled back so it can't break later messages.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Hands-on experience fine-tuning models and with evaluation frameworks</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Support Ticket Router: a fine-tuned DistilBERT classifier and a QLoRA adapter on Llama 3.2 3B for responses, trained on ASU's A100 cluster and published on Hugging Face. MatchDay: a 28-query hand-labeled eval guided a threshold fix that raised hit@2 on answerable queries from 0.583 to 0.917.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logistics">
+    <h2 class="block-title"><span class="idx">4</span> Logistics</h2>
+    <div class="prose small">
+<p>Based in San Francisco, so no relocation is needed. Currently authorized to work in the US on F-1 OPT and eligible for the 24-month STEM OPT extension with an E-Verify employer, which would cover me through May 2029; H-1B sponsorship would be needed after that. Available to start within two weeks of an offer.</p>    </div>
+  </section>
+
+  <footer class="block contact" id="contact">
+    <h2 class="block-title"><span class="idx">5</span> Contact</h2>
+    <ul class="contact-list">
+<li><a href="https://animesh452.github.io/for/resume/a/Animesh_Kumar_Resume.pdf">Resume</a></li><li><a href="https://linkedin.com/in/animeshk452">LinkedIn</a></li><li><a href="https://github.com/Animesh452">GitHub</a></li><li><a href="https://animesh452.github.io">Portfolio</a></li>    </ul>
+  </footer>
+
+</main>
+</body>
+</html>
