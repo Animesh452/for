@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animesh Kumar — Aegis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<script data-goatcounter="https://animesh452.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <p class="letterhead mono">Prepared for Aegis</p>
+    <h1 class="name">Animesh Kumar</h1>
+    <p class="positioning">AI engineer who turns manual processes into AI-powered workflows, from first prototype to production.</p>
+  </header>
+
+  <section class="block" id="why">
+    <h2 class="block-title"><span class="idx">1</span> Why Aegis</h2>
+    <div class="prose">
+<p>Aegis drafts appeals for denied claims and follows each one to resolution. I've built a small, patient-side version of the drafting step: Appeal Agent, a local project, reads a denial letter, computes its deadlines in code and drafts an appeal that leaves clinical facts to the doctor.</p><p>At Aegis I'd take on appeal generation: making sure each draft says only what the supporting records show, and measuring that before anything is submitted, which Appeal Agent already checks with a policy judge for invented clinical facts. I've done a version of this in production at Trinity Tree, a clinical psychology practice: in an LLM pipeline my teammate and I co-built, a second model checks every claim before a clinician approves.</p>    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block-title"><span class="idx">2</span> Relevant work</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Appeal Agent</h3>
+        <p class="work-why">The closest thing I've built to what Aegis does, from the patient's side: a local project, never deployed, covering four plan types with California routing only.</p>
+        <p class="work-desc">Personal project that turns a health insurance denial letter into a plain-English explanation, appeal drafts and a deadline timeline, with schema-validated LLM extraction, deadlines computed only in code, and a custom policy judge.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">Streamlit</li><li class="mono">Pydantic</li><li class="mono">Gemini 3.8 Flash</li><li class="mono">Ollama (Qwen 2.5 7B)</li><li class="mono">PyMuPDF</li><li class="mono">Alinia</li><li class="mono">pytest</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
+        <p class="work-why">LLM drafting in production since mid-September 2026, where I owned the human approval gate.</p>
+        <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Flask</li><li class="mono">Cloud Run</li><li class="mono">Firestore</li><li class="mono">LangSmith</li>        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="fit">
+    <h2 class="block-title"><span class="idx">3</span> Direct fit</h2>
+    <div class="fit-ledger">
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">What you're building</span>Drafting customized appeal letters for each denial</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Appeal Agent, a local project never deployed: fields are extracted only if literally in the letter, and one of five denial categories decides what's drafted. The model writes only the arguments; code writes the dates.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">What you're building</span>End-to-end tracking of every appeal, including submission confirmation, status updates, and final resolution</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline (social posts, not appeals), live since mid-September 2026: I owned the review gate. Each draft's state survives container restarts and resumes days later, with a 24-hour reminder, 48-hour expiry and automatic replacement draft.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">What you're building</span>Prioritizing denials by deadline</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Appeal Agent: deadlines come only from code, from a rules file where every row cites its source. No model states a deadline, and if the letter's own deadline differs, both are shown and flagged.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logistics">
+    <h2 class="block-title"><span class="idx">4</span> Logistics</h2>
+    <div class="prose small">
+<p>Based in San Francisco, so no relocation is needed. Currently authorized to work in the US on F-1 OPT and eligible for the 24-month STEM OPT extension with an E-Verify employer, which would cover me through May 2029; H-1B sponsorship would be needed after that. Available to start within two weeks of an offer.</p>    </div>
+  </section>
+
+  <footer class="block contact" id="contact">
+    <h2 class="block-title"><span class="idx">5</span> Contact</h2>
+    <ul class="contact-list">
+<li><a href="https://animesh452.github.io/for/resume/b/Animesh_Kumar_Resume.pdf">Resume</a></li><li><a href="https://linkedin.com/in/animeshk452">LinkedIn</a></li><li><a href="https://github.com/Animesh452">GitHub</a></li><li><a href="https://animesh452.github.io">Portfolio</a></li>    </ul>
+  </footer>
+
+</main>
+</body>
+</html>
