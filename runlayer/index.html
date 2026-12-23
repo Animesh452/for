@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animesh Kumar — Runlayer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<script data-goatcounter="https://animesh452.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <p class="letterhead mono">Prepared for Runlayer — Applied AI Engineer</p>
+    <h1 class="name">Animesh Kumar</h1>
+    <p class="positioning">AI/ML engineer who ships agentic systems end to end, from retrieval evaluation to production deployment.</p>
+  </header>
+
+  <section class="block" id="why">
+    <h2 class="block-title"><span class="idx">1</span> Why Runlayer</h2>
+    <div class="prose">
+<p>This role is close to what I've been doing at Trinity Tree, a clinical psychology practice. My teammate and I co-built an LLM pipeline that writes the practice's daily social posts from its own website content, with a second model checking every claim and a clinician approving before anything publishes. It has been live with real reviewers since mid-September.</p><p>Runlayer checks agents' actions against company rules. Appeal Agent, a local project of mine, works on a small version of that idea: deadlines come only from code, and a policy judge checks sample drafts against rules I wrote and revised. I'd like to build Sales and Marketing's agents on Runlayer's own layer, alongside the people who use them every day.</p>    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block-title"><span class="idx">2</span> Relevant work</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
+        <p class="work-why">A production LLM system built into a non-technical team's daily work, live with clinical reviewers since mid-September 2026.</p>
+        <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Flask</li><li class="mono">Cloud Run</li><li class="mono">Firestore</li><li class="mono">LangSmith</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>MatchDay</h3>
+        <p class="work-why">An agent wired to live data and tools through MCP, built solo, with an eval that found and fixed a retrieval problem.</p>
+        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG.</p>
+        <p class="work-links mono">
+<a href="https://matchday-901040990547.us-central1.run.app/">Live demo</a><a href="https://github.com/Animesh452/wc2026-agent">Repo</a>        </p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">FastAPI</li><li class="mono">Gemini via Vertex AI (google-genai)</li><li class="mono">Cloud Run</li><li class="mono">MongoDB Atlas + MongoDB MCP</li><li class="mono">Google Cloud Discovery Engine</li><li class="mono">ESPN public API</li><li class="mono">pytest</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>Appeal Agent</h3>
+        <p class="work-why">Structured extraction, evals and guardrails in a local project, never deployed, built solo with Claude Code.</p>
+        <p class="work-desc">Personal project that turns a health insurance denial letter into a plain-English explanation, appeal drafts and a deadline timeline, with schema-validated LLM extraction, deadlines computed only in code, and a custom policy judge.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">Streamlit</li><li class="mono">Pydantic</li><li class="mono">Gemini 3.8 Flash</li><li class="mono">Ollama (Qwen 2.5 7B)</li><li class="mono">PyMuPDF</li><li class="mono">Alinia</li><li class="mono">pytest</li>        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="fit">
+    <h2 class="block-title"><span class="idx">3</span> Direct fit</h2>
+    <div class="fit-ledger">
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Full-stack development across web frameworks, backend systems and cloud infrastructure</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay, built solo: a FastAPI backend on Cloud Run with secrets in Secret Manager, and a plain HTML/JS frontend that sanitizes model replies with DOMPurify, pinned with SRI hashes.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Ship AI projects end to end, from scoping with stakeholders to production deployment and ongoing support</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: live with clinical reviewers since mid-September 2026, built in weekly sprints with the clinical lead. After launch I traced a two-week LinkedIn outage to a token refresh that never ran and fixed it.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Extraction and evaluation pipelines that keep AI outputs accurate and reliable</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Appeal Agent, a local project never deployed: extraction fills a Pydantic schema only with values literally in the letter, else null, and each sample letter's output is diffed against an expected-output fixture.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Engineering practices for AI systems, including evals and security</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Appeal Agent: uploaded letters are never logged or cached. A custom policy judge I revised twice caught 4 of 4 held-out violations, with 0 of 3 false positives, on a small synthetic set written alongside its rules.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logistics">
+    <h2 class="block-title"><span class="idx">4</span> Logistics</h2>
+    <div class="prose small">
+<p>Based in San Francisco, so no relocation is needed. Currently authorized to work in the US on F-1 OPT and eligible for the 24-month STEM OPT extension with an E-Verify employer, which would cover me through May 2029; H-1B sponsorship would be needed after that. Available to start within two weeks of an offer.</p>    </div>
+  </section>
+
+  <footer class="block contact" id="contact">
+    <h2 class="block-title"><span class="idx">5</span> Contact</h2>
+    <ul class="contact-list">
+<li><a href="https://animesh452.github.io/for/resume/b/Animesh_Kumar_Resume.pdf">Resume</a></li><li><a href="https://linkedin.com/in/animeshk452">LinkedIn</a></li><li><a href="https://github.com/Animesh452">GitHub</a></li><li><a href="https://animesh452.github.io">Portfolio</a></li>    </ul>
+  </footer>
+
+</main>
+</body>
+</html>
