@@ -23,7 +23,7 @@
   <section class="block" id="why">
     <h2 class="block-title"><span class="idx">1</span> Why Aegis</h2>
     <div class="prose">
-<p>Aegis drafts appeals for denied claims and follows each one to resolution. I've built a small, patient-side version of the drafting step: Appeal Agent, a local project, reads a denial letter, computes its deadlines in code and drafts an appeal that leaves clinical facts to the doctor.</p><p>At Aegis I'd take on appeal generation: making sure each draft says only what the supporting records show, and measuring that before anything is submitted, which Appeal Agent already checks with a policy judge for invented clinical facts. I've done a version of this in production at Trinity Tree, a clinical psychology practice: in an LLM pipeline my teammate and I co-built, a second model checks every claim before a clinician approves.</p>    </div>
+<p>Aegis drafts appeals for denied claims and follows each one to resolution. I've built a small, patient-side version of the drafting step: Appeal Agent, a local project, reads a denial letter, computes its deadlines in code and drafts an appeal that leaves clinical facts to the doctor.</p><p>At Aegis I'd take on appeal generation: making sure each draft says only what the supporting records show, and measuring that before anything is submitted. Appeal Agent already checks its drafts for invented clinical facts with a policy judge. I've done a version of this in production at Trinity Tree, a clinical psychology practice: in an LLM pipeline my teammate and I co-built, a second model checks every claim before a clinician approves.</p>    </div>
   </section>
 
   <section class="block" id="work">
@@ -38,7 +38,7 @@
       </article>
       <article class="work-item">
         <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
-        <p class="work-why">LLM drafting in production since mid-September 2026, where I owned the human approval gate.</p>
+        <p class="work-why">The production counterpart: LLM drafting with real reviewers approving every output.</p>
         <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
         <ul class="tags">
 <li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Flask</li><li class="mono">Cloud Run</li><li class="mono">Firestore</li><li class="mono">LangSmith</li>        </ul>
