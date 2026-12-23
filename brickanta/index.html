@@ -17,7 +17,7 @@
   <header class="hero">
     <p class="letterhead mono">Prepared for Brickanta — Software / AI Engineering</p>
     <h1 class="name">Animesh Kumar</h1>
-    <p class="positioning">AI/ML engineer who ships agentic systems end to end, from retrieval design to production deployment.</p>
+    <p class="positioning">AI/ML engineer who ships agentic systems end to end, from retrieval evaluation to production deployment.</p>
   </header>
 
   <section class="block" id="why">
@@ -39,7 +39,7 @@
       <article class="work-item">
         <h3>MatchDay</h3>
         <p class="work-why">Built solo and still developing it, with a live demo, a public repo, and an eval that turned a silent retrieval failure into a measured fix.</p>
-        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG; originally built for the Google Cloud Rapid Agent Hackathon (MongoDB track).</p>
+        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG.</p>
         <p class="work-links mono">
 <a href="https://matchday-901040990547.us-central1.run.app/">Live demo</a><a href="https://github.com/Animesh452/wc2026-agent">Repo</a>        </p>
         <ul class="tags">
@@ -48,7 +48,7 @@
       <article class="work-item">
         <h3>Trinity Tree (IT Specialist / Data Scientist): Case tracking system</h3>
         <p class="work-why">The closest match to messy real-world input: staff notes that had to become reliable structured data.</p>
-        <p class="work-desc">Extended a Python document-automation pipeline to track every case in a Google Sheet, owning the slice that turns staff free-text notes into validated sheet updates that never fail silently.</p>
+        <p class="work-desc">Extended a Python document-automation pipeline to track every case in a Google Sheet, owning the slice that turns staff free-text notes into validated sheet updates and the email reminders that prompt providers to submit their reports.</p>
         <ul class="tags">
 <li class="mono">Python</li><li class="mono">pytest</li><li class="mono">Google Sheets API (gspread + raw API)</li><li class="mono">Dropbox API</li><li class="mono">regex</li><li class="mono">difflib</li><li class="mono">GitHub rulesets / PR review</li>        </ul>
       </article>
@@ -66,12 +66,12 @@
       <div class="fit-row">
         <div class="fit-req"><span class="fit-label mono">Requirement</span>Evaluation tooling that measures quality</div>
         <div class="fit-connector" aria-hidden="true"></div>
-        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: a 28-query hand-labeled retrieval eval showed the default relevance threshold was discarding correct results. Changing it raised hit@2 from 0.583 to 0.917 and MRR from 0.583 to 0.894.</div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: a 28-query hand-labeled retrieval eval showed the default relevance threshold was discarding correct results. Changing it raised hit@2 on the 24 answerable queries from 0.583 to 0.917 and MRR from 0.583 to 0.894.</div>
       </div>
       <div class="fit-row">
         <div class="fit-req"><span class="fit-label mono">Requirement</span>Reliability: reduce failures, improve repeatability</div>
         <div class="fit-connector" aria-hidden="true"></div>
-        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Case tracking system: close to 300 pytest tests, checked by deliberately breaking each behavior. A check against the first tab, where cases live, caught a bug that would have silently overwritten stored data on every run.</div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Case tracking system: more than 1,700 pytest tests, checked by deliberately breaking each behavior. A check against the first tab, where cases live, caught a bug that would have silently overwritten stored data on every run.</div>
       </div>
     </div>
   </section>
