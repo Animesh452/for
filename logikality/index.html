@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animesh Kumar — Logikality</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<script data-goatcounter="https://animesh452.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <p class="letterhead mono">Prepared for Logikality — Forward Deployed Engineer (FDE)</p>
+    <h1 class="name">Animesh Kumar</h1>
+    <p class="positioning">AI engineer who turns manual processes into AI-powered workflows, from first prototype to production.</p>
+  </header>
+
+  <section class="block" id="why">
+    <h2 class="block-title"><span class="idx">1</span> Why Logikality</h2>
+    <div class="prose">
+<p>This role starts with how a team already works and ends with something running in production. That's the part of my role at Trinity Tree, a clinical psychology practice, that I've enjoyed most. I replaced a trainee quiz-scoring process that kept breaking, and co-built an LLM pipeline whose drafts are checked against the practice's own website content before a clinician approves them.</p><p>Mortgage and banking operations are new to me. What draws me is that a wrong output there has real consequences, so the checks around the model matter as much as the model. I'd like to build those systems next to the people who use them, and stay with them after launch.</p>    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block-title"><span class="idx">2</span> Relevant work</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
+        <p class="work-why">LangGraph in production: every draft's claims are checked against source content, and a person approves before anything goes out.</p>
+        <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Flask</li><li class="mono">Docker</li><li class="mono">Cloud Run</li><li class="mono">Firestore</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>MatchDay</h3>
+        <p class="work-why">RAG, tool calling and API integrations in one agent, built solo and live on Google Cloud.</p>
+        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG.</p>
+        <p class="work-links mono">
+<a href="https://matchday-901040990547.us-central1.run.app/">Live demo</a><a href="https://github.com/Animesh452/wc2026-agent">Repo</a>        </p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">FastAPI</li><li class="mono">Gemini via Vertex AI (google-genai)</li><li class="mono">Cloud Run</li><li class="mono">MongoDB Atlas + MongoDB MCP</li><li class="mono">Google Cloud Discovery Engine</li><li class="mono">ESPN public API</li><li class="mono">pytest</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>Appeal Agent</h3>
+        <p class="work-why">Intelligent document processing: extracting structured fields from letters as PDFs or photos, in a local project, never deployed.</p>
+        <p class="work-desc">Personal project that turns a health insurance denial letter into a plain-English explanation, appeal drafts and a deadline timeline, with schema-validated LLM extraction, deadlines computed only in code, and a custom policy judge.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">Pydantic</li><li class="mono">PyMuPDF</li><li class="mono">Gemini 3.8 Flash</li><li class="mono">Groq (gpt-oss-120b)</li><li class="mono">Ollama (Qwen 2.5 7B)</li><li class="mono">Streamlit</li><li class="mono">pytest</li>        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="fit">
+    <h2 class="block-title"><span class="idx">3</span> Direct fit</h2>
+    <div class="fit-ledger">
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>AI-powered applications using LLMs, RAG and intelligent document processing</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Appeal Agent, a local project never deployed: extracts a denial letter from PDF or photo (text first, vision fallback with no text layer) into a schema-validated record, filling a field only if it's literally in the letter.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Exposure to agentic AI and frameworks such as LangChain or LangGraph</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: I owned the LangGraph review gate. Its state is saved in Firestore, so a run can wait days for a clinician and resume, and simultaneous clicks can't process a draft twice.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Understanding of RAG pipelines</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: a 28-query hand-labeled eval showed the default relevance threshold was discarding correct results. After a threshold sweep, hit@2 on the 24 answerable queries rose from 0.583 to 0.917.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Troubleshoot, monitor and continuously optimise deployed solutions</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: when LinkedIn posts stopped for two weeks, logs showed the token refresh never ran and the service account lacked write access. I granted the narrowest role that fixed it and confirmed with a real post.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logistics">
+    <h2 class="block-title"><span class="idx">4</span> Logistics</h2>
+    <div class="prose small">
+<p>Indian citizen, so no work authorization is needed. Currently based in San Francisco and open to relocating to Bengaluru for the role. Available to start within 3-4 weeks of an offer, allowing for notice period and an international move.</p>    </div>
+  </section>
+
+  <footer class="block contact" id="contact">
+    <h2 class="block-title"><span class="idx">5</span> Contact</h2>
+    <ul class="contact-list">
+<li><a href="https://animesh452.github.io/for/resume/b/Animesh_Kumar_Resume.pdf">Resume</a></li><li><a href="https://linkedin.com/in/animeshk452">LinkedIn</a></li><li><a href="https://github.com/Animesh452">GitHub</a></li><li><a href="https://animesh452.github.io">Portfolio</a></li>    </ul>
+  </footer>
+
+</main>
+</body>
+</html>
