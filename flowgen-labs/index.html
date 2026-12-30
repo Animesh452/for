@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Animesh Kumar — FlowGen Labs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css">
+<script data-goatcounter="https://animesh452.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main class="page">
+
+  <header class="hero">
+    <p class="letterhead mono">Prepared for FlowGen Labs — Forward Deployed Engineer</p>
+    <h1 class="name">Animesh Kumar</h1>
+    <p class="positioning">AI engineer who turns manual processes into AI-powered workflows, from first prototype to production.</p>
+  </header>
+
+  <section class="block" id="why">
+    <h2 class="block-title"><span class="idx">1</span> Why FlowGen Labs</h2>
+    <div class="prose">
+<p>You describe expertise that lives in people's daily decisions and in exceptions only a few know how to handle. I work on a small version of that at Trinity Tree, a clinical psychology practice. In weekly sprints with the clinical lead and project manager, my teammate and I co-built an LLM pipeline that has been live since mid-September. I've kept fixing it since, tracing failures through production logs.</p><p>Enterprise systems at your scale are new to me, SAP included. I build with Claude Code day to day, using project CLAUDE.md files and custom skills for development and testing, and I want to keep working beside people who run a process and carry what I learn into the next deployment.</p>    </div>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block-title"><span class="idx">2</span> Relevant work</h2>
+    <div class="work-list">
+      <article class="work-item">
+        <h3>MatchDay</h3>
+        <p class="work-why">Planning, tool use and retrieval in a hand-written agent loop, built solo without a framework.</p>
+        <p class="work-desc">Conversational football agent on Cloud Run: custom 21-tool Gemini loop with MongoDB MCP and evaluated Discovery Engine RAG.</p>
+        <p class="work-links mono">
+<a href="https://matchday-901040990547.us-central1.run.app/">Live demo</a><a href="https://github.com/Animesh452/wc2026-agent">Repo</a>        </p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">FastAPI</li><li class="mono">Gemini via Vertex AI (google-genai)</li><li class="mono">Cloud Run</li><li class="mono">MongoDB Atlas + MongoDB MCP</li><li class="mono">Google Cloud Discovery Engine</li><li class="mono">ESPN public API</li><li class="mono">pytest</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Social media pipeline</h3>
+        <p class="work-why">Guardrails and human approval in a production LLM system, built with the practice's staff as stakeholders.</p>
+        <p class="work-desc">Co-built a LangGraph pipeline on Google Cloud that drafts daily social posts, fact-checks them with a second provider's model, and publishes only after a clinician approves by email.</p>
+        <ul class="tags">
+<li class="mono">Python</li><li class="mono">LangGraph</li><li class="mono">OpenAI GPT-5.5</li><li class="mono">Gemini 3.5 Flash (Vertex AI)</li><li class="mono">Flask</li><li class="mono">Cloud Run</li><li class="mono">Firestore</li><li class="mono">LangSmith</li>        </ul>
+      </article>
+      <article class="work-item">
+        <h3>Trinity Tree (IT Specialist / Data Scientist): Trainee onboarding automation</h3>
+        <p class="work-why">Rules-based process automation inside Microsoft 365, including a SharePoint permissions fix, in production at two practices.</p>
+        <p class="work-desc">Power Automate flows, in production at a clinical psychology practice and its sister practice, that score trainees' Microsoft Forms quizzes, log passes in SharePoint, and email retry notices and completion certificates.</p>
+        <ul class="tags">
+<li class="mono">Power Automate</li><li class="mono">Microsoft Forms</li><li class="mono">SharePoint</li><li class="mono">Outlook</li><li class="mono">Python</li><li class="mono">python-docx</li><li class="mono">Playwright</li>        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="fit">
+    <h2 class="block-title"><span class="idx">3</span> Direct fit</h2>
+    <div class="fit-ledger">
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Configure agent behavior across planning, tool use, retrieval and prompts</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: a failed turn is rolled back so a half-finished tool call can't break later messages. The system prompt lives in its own file, and the app won't start if a placeholder is missing.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Evaluation plans</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>MatchDay: I hand-labeled 28 queries and found the default relevance threshold was discarding correct results. Changing it raised hit@2 on the 24 answerable queries from 58% to 92%.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Configure and validate guardrails so agents operate safely and predictably</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Social media pipeline: I owned the review gate. Unanswered drafts expire after 48 hours, simultaneous clicks can't double-process, and I fixed a flaw where email security scanners could trigger approval actions.</div>
+      </div>
+      <div class="fit-row">
+        <div class="fit-req"><span class="fit-label mono">Requirement</span>Design the right abstractions for repeatable deployments</div>
+        <div class="fit-connector" aria-hidden="true"></div>
+        <div class="fit-evidence"><span class="fit-label mono">Evidence</span>Trainee onboarding: one scoring pattern covers about 25 quizzes at each practice. My Python tooling turns a quiz Word document into a Microsoft Form and answer key, leaving a few configuration changes per quiz.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="logistics">
+    <h2 class="block-title"><span class="idx">4</span> Logistics</h2>
+    <div class="prose small">
+<p>Based in San Francisco, so no relocation is needed. Currently authorized to work in the US on F-1 OPT and eligible for the 24-month STEM OPT extension with an E-Verify employer, which would cover me through May 2029; H-1B sponsorship would be needed after that. Available to start within two weeks of an offer.</p>    </div>
+  </section>
+
+  <footer class="block contact" id="contact">
+    <h2 class="block-title"><span class="idx">5</span> Contact</h2>
+    <ul class="contact-list">
+<li><a href="https://animesh452.github.io/for/resume/a/Animesh_Kumar_Resume.pdf">Resume</a></li><li><a href="https://linkedin.com/in/animeshk452">LinkedIn</a></li><li><a href="https://github.com/Animesh452">GitHub</a></li><li><a href="https://animesh452.github.io">Portfolio</a></li>    </ul>
+  </footer>
+
+</main>
+</body>
+</html>
